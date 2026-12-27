@@ -1,71 +1,106 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#20152f">
-  <meta name="description" content="Official Lady Bear game downloads and project links.">
-  <title>Bear Den Store</title>
-  <style>
-    :root{color-scheme:dark;--bg:#17121f;--panel:#251d31;--line:#443653;--text:#fff8ff;--muted:#c8bad3;--pink:#ff9acb;--mint:#9debd0}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#3a2146 0,transparent 34rem),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
-    main{width:min(1080px,92vw);margin:auto;padding:42px 0 64px}header{margin-bottom:30px}h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.05;margin:0 0 12px}h2{font-size:1.25rem;margin:0 0 8px}p{margin:0 0 14px}.sub{color:var(--muted);max-width:680px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}.card{background:linear-gradient(145deg,#2d223a,var(--panel));border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;min-height:210px}.tag{display:inline-flex;align-self:flex-start;border:1px solid #5a4568;border-radius:999px;padding:3px 10px;color:var(--mint);font-size:.78rem;font-weight:700;letter-spacing:.04em;margin-bottom:12px}.muted{color:var(--muted);font-size:.92rem}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:14px}a{color:var(--pink);text-underline-offset:3px}.button{display:inline-block;background:var(--pink);color:#26162a;text-decoration:none;font-weight:800;border-radius:999px;padding:9px 15px}.button.secondary{background:transparent;color:var(--text);border:1px solid #735c83}.note{border-left:3px solid var(--mint);padding:10px 14px;background:#211c2b;border-radius:0 10px 10px 0;margin:24px 0;color:var(--muted)}footer{margin-top:34px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.88rem}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<meta name="description" content="Bear Den Store — discover, install and update free games and apps from Lady Bear and Jarvis.">
+<title>Bear Den Store — Free Apps & Games</title>
+<style>
+:root{color-scheme:dark;--bg:#10151f;--surface:#192230;--surface2:#202c3d;--line:#344255;--text:#f4f7fb;--muted:#aab7c8;--green:#a7f3d0;--green2:#34d399;--blue:#9bc7ff;--pink:#ffb5d2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}button,input{font:inherit}button{cursor:pointer}
+.top{position:sticky;top:0;z-index:5;background:#111a27ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1240px;margin:auto;padding:13px 22px;display:flex;align-items:center;gap:18px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.15rem;font-weight:850;white-space:nowrap}.bear{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,#f8c98e,#e99a65);display:grid;place-items:center;font-size:24px}.nav{display:flex;gap:18px;margin-left:12px}.nav a{text-decoration:none;color:var(--muted);font-weight:650}.nav a:hover,.nav a.active{color:var(--green)}.search{margin-left:auto;max-width:340px;flex:1;position:relative}.search input{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:11px 16px 11px 42px;outline:none}.search:before{content:"⌕";position:absolute;left:16px;top:6px;font-size:24px;color:var(--muted)}
+main{max-width:1240px;margin:auto;padding:26px 22px 70px}.hero{border:1px solid #35534e;border-radius:25px;padding:30px;background:radial-gradient(ellipse at 85% 10%,#294e4a 0,transparent 42%),linear-gradient(120deg,#1c3340,#1b2837 65%,#29233b);display:flex;align-items:center;justify-content:space-between;gap:25px}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.05;margin:0 0 12px}.hero p{color:#c4d3df;max-width:690px;margin:0}.hero-art{font-size:clamp(64px,10vw,110px);filter:drop-shadow(0 12px 15px #0006)}.free{display:inline-flex;align-items:center;gap:7px;background:#173d36;color:var(--green);padding:6px 11px;border-radius:999px;font-size:.78rem;font-weight:800;letter-spacing:.06em;margin-bottom:13px}
+.stats{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px;color:#c7d5df;font-size:.88rem}.stats strong{color:white}
+.toolbar{display:flex;align-items:center;gap:9px;overflow:auto;padding:22px 0 14px}.chip{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 15px;white-space:nowrap}.chip.active,.chip:hover{background:#24483f;border-color:#4e9d82;color:#d9fff0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:20px 0 14px}.section-head h2{margin:0;font-size:1.35rem}.section-head p{margin:3px 0 0;color:var(--muted);font-size:.9rem}.small-link{border:0;background:none;color:var(--green);font-weight:700}
+.featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.feature{border:1px solid var(--line);border-radius:18px;padding:17px;background:linear-gradient(145deg,#26364a,#1b2635);display:flex;gap:14px;min-height:142px}.app-icon{width:62px;height:62px;border-radius:17px;display:grid;place-items:center;font-size:30px;flex:none;background:linear-gradient(145deg,#35546a,#283448);border:1px solid #526b80}.feature h3{margin:1px 0 4px}.feature p{margin:0;color:var(--muted);font-size:.85rem}.feature .small-link{padding:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;min-height:230px;transition:transform .16s,border-color .16s}.card:hover{transform:translateY(-2px);border-color:#668b89}.card-top{display:flex;gap:12px;align-items:center;margin-bottom:13px}.card .app-icon{width:56px;height:56px}.card h3{font-size:1rem;line-height:1.25;margin:0 0 4px}.maker{font-size:.78rem;color:var(--muted)}.description{color:#c2ccda;font-size:.86rem;margin:0 0 12px}.meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding:7px 0 12px}.pill{font-size:.7rem;border:1px solid #3c5062;color:#c3d0df;padding:3px 8px;border-radius:999px}.pill.live{color:var(--green);border-color:#3a7867}.pill.dev{color:#ffd8a6;border-color:#80633e}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid #5c7186;background:#29394d;color:white;border-radius:999px;padding:8px 13px;font-weight:750;font-size:.82rem}.btn.primary{background:var(--green);border-color:var(--green);color:#10251f}.btn:disabled{opacity:.5;cursor:wait}.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px;grid-column:1/-1}.notice{margin:24px 0;border:1px solid #47566a;background:#172334;padding:15px 17px;border-radius:14px;color:#c6d2df;font-size:.88rem}.notice strong{color:white}.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.status{color:var(--muted);font-size:.83rem}.hidden{display:none!important}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.featured{grid-template-columns:1fr 1fr}.nav{display:none}}
+@media(max-width:560px){.top-inner{padding:10px 14px;gap:10px}.brand span:last-child{display:none}.search{max-width:none}main{padding:18px 14px 50px}.hero{padding:23px 20px}.hero-art{font-size:58px}.featured,.grid{grid-template-columns:1fr}.feature{min-height:unset}.section-head{align-items:center}}
+</style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>🐻 Bear Den Store</h1>
-    <p class="sub">Official downloads and project links for Lady Bear games. Every listed app and game is FREE — no paid tiers, subscriptions, or paid downloads. Only published release files are offered as downloads; projects without a verified public release are clearly marked as in development.</p>
-  </header>
-  <section aria-labelledby="games-title">
-    <h2 id="games-title">Available games</h2>
-    <div class="grid">
-      <article class="card">
-        <span class="tag">ANDROID · RELEASE</span>
-        <h2>🎮 Puffle Rush</h2>
-        <p class="muted">Latest published release: v1.40 · December 15, 2026. Current source version: 1.45; newer build is not yet a published signed release.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/solo23cute/Puffle-Rush-Game/releases/download/v1.40/PuffleRush-v1.40.apk">Download APK</a>
-          <a class="button secondary" href="https://github.com/solo23cute/Puffle-Rush-Game/releases">All releases</a>
-        </div>
-      </article>
-      <article class="card">
-        <span class="tag">ANDROID · RELEASE</span>
-        <h2>🍬 Candy Rush</h2>
-        <p class="muted">Latest published release: v1.4.45 · December 24, 2026. Current source version: 1.4.52; newer build is not yet a published release.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/solo23cute/Candy-Rush-mobile-game-/releases/download/v1.4.45/CandyRush-v1.4.45.apk">Download APK</a>
-          <a class="button secondary" href="https://github.com/solo23cute/Candy-Rush-mobile-game-/releases">All releases</a>
-          <a class="button secondary" href="https://solo23cute.github.io/Candy-Rush-web/">Play web version</a>
-        </div>
-      </article>
-      <article class="card">
-        <span class="tag">ANDROID · RELEASE</span>
-        <h2>🧸 Sprite Hollow</h2>
-        <p class="muted">Latest published release found: v4.9.97 · December 10, 2026.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/solo23cute/SpriteHollow/releases/download/v4.9.97/SpriteHollow-release.apk">Download APK</a>
-          <a class="button secondary" href="https://github.com/solo23cute/SpriteHollow/releases">All releases</a>
-        </div>
-      </article>
-    </div>
-  </section>
-  <section aria-labelledby="work-title" style="margin-top:30px">
-    <h2 id="work-title">In development</h2>
-    <div class="grid">
-      <article class="card"><span class="tag">DEVELOPMENT</span><h2>🐻 Super Bear Rush</h2><p class="muted">Godot project validation is underway. No public release APK was found.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/Super-Bear-Rush">Project repository</a></div></article>
-      <article class="card"><span class="tag">PLAYTEST BUILD</span><h2>🌎 Armyverse / Omniverse</h2><p class="muted">Windows playtest pipeline exists; no public release download was found.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/omniverse">Project repository</a></div></article>
-      <article class="card"><span class="tag">ANDROID · PRE-RELEASE APK</span><h2>🧩 RemakeCraft</h2><p class="muted">v0.3.0 Re-craft Edition preview. This is a published debug/prerelease APK, not a stable production release. Includes app analysis and original project recreation workflows.</p><div class="actions"><a class="button" href="https://github.com/solo23cute/RemakeCraft/releases/download/v0.3.0/app-debug.apk">Download preview APK</a><a class="button secondary" href="https://github.com/solo23cute/RemakeCraft/releases">All releases</a><a class="button secondary" href="https://github.com/solo23cute/RemakeCraft">Project repository</a></div></article>
-      <article class="card"><span class="tag">ANDROID · PRE-RELEASE APK</span><h2>🧊 PolyForge 3D</h2><p class="muted">v1.1.6 creator preview. This is a published prerelease APK, not a stable production release. Validate import, cutout, recolor, texture and export workflows before treating it as production-ready.</p><div class="actions"><a class="button" href="https://github.com/solo23cute/PolyForge-3D/releases/download/v1.1.6/PolyForge-3D-1.1.6-code9.apk">Download preview APK</a><a class="button secondary" href="https://github.com/solo23cute/PolyForge-3D/releases">All releases</a><a class="button secondary" href="https://github.com/solo23cute/PolyForge-3D">Project repository</a></div></article>
-      <article class="card"><span class="tag">ANDROID · WINDOWS · CHROME · RELEASE</span><h2>🤝 Clicker AI Buddy</h2><p class="muted">Published v3.5.11 release. The Clicker source project is retained while its useful assistant capabilities are integrated into Jarvis.</p><div class="actions"><a class="button" href="https://github.com/solo23cute/clicker/releases/download/v3.5.11/Clicker.apk">Download Android APK</a><a class="button" href="https://github.com/solo23cute/clicker/releases/download/v3.5.11/Clicker.exe">Download Windows app</a><a class="button secondary" href="https://github.com/solo23cute/clicker/releases/download/v3.5.11/ClickerChromeExtension.zip">Chrome extension</a><a class="button secondary" href="https://github.com/solo23cute/clicker">Project repository</a></div></article>
-      <article class="card"><span class="tag">PLANNED · NO DOWNLOAD</span><h2>📚 StoryVerse AI</h2><p class="muted">Planned offline-first audio-series and story app. The repository is currently empty and no release build is available; this remains a back-burner project.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/storyverse-ai-android">Project repository</a></div></article>
-      <article class="card"><span class="tag">ANDROID + WINDOWS · DOWNLOAD PAUSED</span><h2>🤖 Jarvis AI + Jarvis Mobile</h2><p class="muted">Latest published release: v5.2 (Android APK and Windows EXE exist). Downloads are temporarily withheld until signing-key rotation and release integrity are verified. Jarvis Mobile is included in this listing; no unsafe APK link is provided.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/jarvis">Project repository</a><a class="button secondary" href="https://github.com/solo23cute/jarvis/releases">Release history</a></div></article>
-    </div>
-  </section>
-  <p class="note">Android APKs are downloaded from the projects’ official GitHub Releases. Check the release notes and your device’s Android compatibility before installing. This store does not claim that a newly built QA artifact is a published stable release.</p>
-  <footer>Bear Den Store · Lady Bear projects · Release information checked December 27, 2026.</footer>
+<div class="top"><div class="top-inner">
+<a class="brand" href="#"><span class="bear">🐻</span><span>Bear Den Store</span></a>
+<nav class="nav"><a class="active" href="#discover">Discover</a><a href="#games">Games</a><a href="#apps">Apps</a><a href="#coming">Coming soon</a></nav>
+<div class="search"><input id="search" type="search" placeholder="Search apps, games and projects" aria-label="Search the store"></div>
+</div></div>
+<main id="discover">
+<section class="hero">
+<div><div class="free">✓ 100% FREE STORE</div><h1>Your projects.<br>One happy place.</h1><p>Discover every game, app and creative tool from Lady Bear and Jarvis. Browse new projects, install releases and check for updates—all in one place. No purchases, subscriptions or paid downloads.</p><div class="stats"><span><strong id="project-count">—</strong> projects</span><span><strong>Free</strong> downloads</span><span><strong>New</strong> releases & updates</span></div></div>
+<div class="hero-art" aria-hidden="true">🐻🎮</div>
+</section>
+<div class="toolbar" role="group" aria-label="Filter projects">
+<button class="chip active" data-filter="all">For you</button><button class="chip" data-filter="game">Games</button><button class="chip" data-filter="app">Apps</button><button class="chip" data-filter="tool">Creative tools</button><button class="chip" data-filter="upcoming">Coming soon</button><button class="chip" data-filter="released">Available now</button>
+</div>
+<section>
+<div class="section-head"><div><h2>Featured</h2><p>Jump back into the projects to explore.</p></div></div>
+<div class="featured" id="featured"></div>
+</section>
+<section id="games"><div class="section-head"><div><h2>Explore all projects</h2><p>Games, apps, creative tools and projects in progress.</p></div><button class="small-link" id="refresh">Check for updates ↻</button></div>
+<div class="grid" id="catalog"><div class="empty">Loading your projects…</div></div><p class="status" id="status" aria-live="polite">Checking published releases…</p>
+</section>
+<div class="notice"><strong>How updates work:</strong> Bear Den checks each connected project's latest GitHub Release. When a newer APK is published, its card shows the latest version and an Update / Download button. Android will ask you to confirm installation. Updates must be signed with the same app signing key and use a higher version code to install over an existing copy and preserve app data. The store never installs silently or deletes your saves.</div>
+<section id="coming"><div class="section-head"><div><h2>Coming soon</h2><p>Future projects stay visible even before a download is ready.</p></div></div><div class="grid" id="upcoming"></div></section>
+<footer class="footer"><span>🐻 Bear Den Store · Lady Bear & Jarvis projects · Everything is free.</span><span><a href="https://github.com/solo23cute" target="_blank" rel="noopener">Project source & releases</a> · Release information refreshes from GitHub.</span></footer>
 </main>
-</body>
-</html>
+<script>
+const OWNER="solo23cute";
+const projects=[
+{id:"candy-rush",repo:"Candy-Rush-mobile-game-",name:"Candy Rush",kind:"game",icon:"🍬",maker:"Lady Bear · Jarvis assisted",desc:"A colorful single-player 3D candy runner with themed worlds, levels, companions and power-ups.",featured:true,web:"https://solo23cute.github.io/Candy-Rush-web/"},
+{id:"puffle-rush",repo:"Puffle-Rush-Game",name:"Puffle Rush",kind:"game",icon:"🐾",maker:"Lady Bear · Jarvis assisted",desc:"A fast, playful Puffle adventure with rolling, collecting and endless-runner action.",featured:true},
+{id:"sprite-hollow",repo:"SpriteHollow",name:"Sprite Hollow",kind:"game",icon:"🧸",maker:"Lady Bear · Jarvis assisted",desc:"A virtual-pet world with creatures to collect, care for and grow.",featured:true},
+{id:"super-bear-rush",repo:"Super-Bear-Rush",name:"Super Bear Rush",kind:"game",icon:"🐻",maker:"Jarvis project",desc:"A bear-themed game project in active development."},
+{id:"omniverse",repo:"omniverse",name:"Armyverse / Omniverse",kind:"game",icon:"🌎",maker:"Jarvis project",desc:"A large open-world game project with cities, characters and exploration."},
+{id:"clicker",repo:"clicker",name:"Clicker AI Buddy",kind:"app",icon:"🤝",maker:"Jarvis project",desc:"A helpful assistant companion with Android, desktop and browser editions."},
+{id:"jarvis",repo:"jarvis",name:"Jarvis AI",kind:"app",icon:"🤖",maker:"Jarvis project",desc:"The personal AI assistant project and its app releases."},
+{id:"lil-bear",repo:"Lil-Bear-AI-Studio",name:"Lil Bear AI Studio",kind:"app",maker:"Jarvis project",icon:"🐻",desc:"A private personal AI companion and studio project.",upcoming:true},
+{id:"remakecraft",repo:"RemakeCraft",name:"RemakeCraft",kind:"tool",icon:"🧩",maker:"Jarvis project",desc:"A mobile app and game creation studio for building original projects.",upcoming:true},
+{id:"polyforge",repo:"PolyForge-3D",name:"PolyForge 3D",kind:"tool",icon:"🧊",maker:"Jarvis project",desc:"A 3D creation tool for models, textures, materials and exports."},
+{id:"uv-texture",repo:"UV-texture-app",name:"UV Texture App",kind:"tool",icon:"🎨",maker:"Jarvis project",desc:"A utility project for UVs and texture workflows."},
+{id:"storyverse",repo:"storyverse-ai-android",name:"StoryVerse AI",kind:"app",icon:"📚",maker:"Future project",desc:"An offline-first story and audio-series experience.",upcoming:true},
+{id:"sprite-collect",repo:"sprite-collect-and-care-and-merge-and-level-up-mobile-game",name:"Sprite Collect & Care",kind:"game",icon:"🥚",maker:"Jarvis project",desc:"Collect, care for, merge and level up adorable sprites.",upcoming:true},
+{id:"sprite-collect-mobile",repo:"sprite-collect-and-care-and-merge-and-level-up-mobile",name:"Sprite Collect & Care Mobile",kind:"game",icon:"🌱",maker:"Jarvis project",desc:"A companion mobile project for the sprite collecting game.",upcoming:true},
+{id:"puffle-rush-2",repo:"Puffle-Rush2",name:"Puffle Rush 2",kind:"game",icon:"🐧",maker:"Jarvis project",desc:"A separate Puffle Rush development project.",upcoming:true},
+{id:"puffle-rush-web",repo:"puffle-rush",name:"Puffle Rush Web",kind:"game",icon:"🕹️",maker:"Jarvis project",desc:"Web edition and development source for Puffle Rush."},
+{id:"candy-rush-web",repo:"Candy-Rush-web",name:"Candy Rush Web",kind:"game",icon:"🍭",maker:"Jarvis project",desc:"Play the Candy Rush web edition.",web:"https://solo23cute.github.io/Candy-Rush-web/"},
+{id:"sprite-hollow-web",repo:"SpriteHollow-web",name:"Sprite Hollow Web",kind:"game",icon:"🌸",maker:"Jarvis project",desc:"Web project and companion experience for Sprite Hollow."},
+{id:"super-bear-web",repo:"Super-Bear-Rush-web",name:"Super Bear Rush Web",kind:"game",icon:"🍯",maker:"Jarvis project",desc:"Web companion project for Super Bear Rush.",upcoming:true},
+{id:"sprite-hollow-mobile",repo:"The-Sprite-Hollow-Mobile-Game-V.30.00",name:"Sprite Hollow Mobile Legacy",kind:"game",icon:"🧸",maker:"Legacy project",desc:"Earlier mobile game repository; retained in the project archive.",upcoming:true},
+{id:"sprite-hollow-virtual-pet",repo:"The-Sprite-Hollows-Virtual-Pet-Moblie-Game",name:"Sprite Hollow Virtual Pet",kind:"game",icon:"🐾",maker:"Legacy project",desc:"Virtual-pet game development repository.",upcoming:true},
+{id:"sprite-hollow-v345",repo:"The-Sprite-Hollow-V.3.4.5.V55",name:"Sprite Hollow v3 Archive",kind:"game",icon:"📦",maker:"Legacy project",desc:"Archived version-line project repository.",upcoming:true},
+{id:"mid-sprite",repo:"Mid-Sprite-Hollow",name:"Mid Sprite Hollow",kind:"game",icon:"🌿",maker:"Development project",desc:"A related Sprite Hollow development repository.",upcoming:true},
+{id:"puffle-features",repo:"puffle-rush-endless-runner-features",name:"Puffle Rush Features",kind:"tool",icon:"🛠️",maker:"Development project",desc:"Feature-development repository for Puffle Rush.",upcoming:true},
+{id:"puuffe",repo:"puuffe",name:"Puuffe Project",kind:"game",icon:"🧩",maker:"Development project",desc:"Additional game project repository; release status to be confirmed.",upcoming:true},
+{id:"stunning-sniffle",repo:"stunning-sniffle",name:"Stunning Sniffle",kind:"tool",icon:"✨",maker:"Development project",desc:"Additional project repository; details and release status to be confirmed.",upcoming:true}
+];
+// Also discover every other public repository owned by the creator so new projects
+// automatically appear without having to edit this page for each new repo.
+async function discoverPublicProjects(){
+  try{
+    const response=await fetch("https://api.github.com/users/"+OWNER+"/repos?type=owner&per_page=100&sort=updated",{headers:{Accept:"application/vnd.github+json"}});
+    if(!response.ok)throw new Error("Project directory is temporarily unavailable");
+    const repos=await response.json();
+    const known=new Set(projects.map(p=>p.repo.toLowerCase()));
+    for(const repo of repos){
+      if(repo.fork||repo.name.toLowerCase()==="bear-den-store"||known.has(repo.name.toLowerCase()))continue;
+      const n=(repo.name+" "+(repo.description||"")).toLowerCase();
+      const kind=/game|rush|runner|hollow|sprite|bear|candy|puffle|omniverse/.test(n)?"game":/ai|assistant|story|mobile|app/.test(n)?"app":"tool";
+      projects.push({id:"repo-"+repo.id,repo:repo.name,name:repo.name.replace(/[-_]+/g," ").replace(/\b\w/g,m=>m.toUpperCase()),kind,icon:kind==="game"?"🎮":kind==="app"?"📱":"🧰",maker:"Lady Bear · Jarvis project",desc:repo.description||"A project from the Lady Bear and Jarvis repository collection.",upcoming:true,archived:repo.archived});
+      known.add(repo.name.toLowerCase());
+    }
+  }catch(error){$("status").textContent="Showing saved project directory; live repository discovery is temporarily unavailable."}
+}
+const $=id=>document.getElementById(id);let filter="all",query="",loading=false;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const releaseCache=new Map();
+async function latestRelease(repo){if(releaseCache.has(repo))return releaseCache.get(repo);try{const r=await fetch("https://api.github.com/repos/"+OWNER+"/"+encodeURIComponent(repo)+"/releases/latest",{headers:{Accept:"application/vnd.github+json"}});if(!r.ok)throw new Error("No published release");const d=await r.json();const a=(d.assets||[]).filter(x=>/\.apk$/i.test(x.name));const info={tag:d.tag_name,name:d.name||d.tag_name,url:d.html_url,body:d.body||"",published:d.published_at,apk:a[0]||null,assets:d.assets||[]};releaseCache.set(repo,info);return info}catch(e){const v=null;releaseCache.set(repo,v);return v}}
+function card(p,r){const released=!!r,apk=r?.apk,dev=p.upcoming&&!released;const label=released?(apk?"APK RELEASE":"RELEASE · NO APK"):(p.upcoming?"COMING SOON":"IN DEVELOPMENT");const version=released?r.tag:"No published release";const action=apk?'<a class="btn primary" href="'+esc(apk.browser_download_url)+'" target="_blank" rel="noopener">↓ '+"Get latest APK"+'</a>':p.web?'<a class="btn primary" href="'+esc(p.web)+'" target="_blank" rel="noopener">▶ Play online</a>':'<a class="btn" href="https://github.com/'+OWNER+'/'+esc(p.repo)+'" target="_blank" rel="noopener">Project page</a>';const releases='<a class="btn" href="https://github.com/'+OWNER+'/'+esc(p.repo)+'/releases" target="_blank" rel="noopener">Releases</a>';return '<article class="card"><div class="card-top"><div class="app-icon">'+esc(p.icon||"📦")+'</div><div><h3>'+esc(p.name)+'</h3><div class="maker">'+esc(p.maker||"Lady Bear project")+'</div></div></div><p class="description">'+esc(p.desc||"Project from Lady Bear and Jarvis.")+'</p><div class="meta"><span class="pill">'+esc(p.kind==="game"?"GAME":p.kind==="app"?"APP":"CREATIVE TOOL")+'</span><span class="pill '+(released?"live":dev?"dev":"")+'">'+label+'</span><span class="pill">'+esc(version)+'</span></div><div class="actions">'+action+releases+'</div></article>'}
+function visible(p){if(query&&!((p.name+" "+p.desc+" "+p.maker+" "+p.repo).toLowerCase().includes(query)))return false;if(filter==="all")return true;if(filter==="released")return !!p.release?.apk||!!p.web;if(filter==="upcoming")return !!p.upcoming&&!p.release;if(filter==="game"||filter==="app"||filter==="tool")return p.kind===filter;return true}
+function render(){const items=projects.filter(visible);$("catalog").innerHTML=items.length?items.map(p=>card(p,p.release)).join(""):'<div class="empty">No projects match your search. Try another name or category.</div>';const upcoming=projects.filter(p=>p.upcoming&&!p.release);$("upcoming").innerHTML=upcoming.length?upcoming.map(p=>card(p,p.release)).join(""):'<div class="empty">No upcoming projects to show.</div>';const featured=projects.filter(p=>p.featured);$("featured").innerHTML=featured.map(p=>'<article class="feature"><div class="app-icon">'+esc(p.icon)+'</div><div><h3>'+esc(p.name)+'</h3><p>'+esc(p.desc)+'</p><button class="small-link" data-open="'+esc(p.id)+'">Explore project →</button></div></article>').join("");$("project-count").textContent=projects.length}
+async function checkReleases(){if(loading)return;loading=true;$("status").textContent="Checking latest published releases…";$("refresh").disabled=true;let done=0;await Promise.all(projects.map(async p=>{p.release=await latestRelease(p.repo);done++;$("status").textContent="Checking releases · "+done+" of "+projects.length}));projects.forEach(p=>{p.installed=false});render();const count=projects.filter(p=>p.release?.apk).length;$("status").textContent="Checked "+projects.length+" projects. "+count+" have a published APK release. Refresh any time to check for updates.";loading=false;$("refresh").disabled=false}
+$("search").addEventListener("input",e=>{query=e.target.value.trim().toLowerCase();render()});document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));render()}));$("refresh").addEventListener("click",()=>{releaseCache.clear();checkReleases()});document.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b){const p=projects.find(x=>x.id===b.dataset.open);if(p)window.open("https://github.com/"+OWNER+"/"+p.repo,"_blank","noopener")}});render();(async()=>{await discoverPublicProjects();render();await checkReleases()})();
+</script>
+</body></html>
