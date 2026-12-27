@@ -34,5 +34,5 @@ const A=[
 ["🪺","Mid Sprite Hollow","Classic","Coming soon","Earlier Sprite Hollow project.","https://github.com/solo23cute/Mid-Sprite-Hollow"]
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById("apps").innerHTML=A.map(a=>'<article class="card"><div class="meta"><span class="tag">'+esc(a[3])+'</span><span class="price">FREE</span></div><h2>'+esc(a[0]+' '+a[1])+'</h2><p class="muted">'+esc(a[4])+'</p><div class="actions">'+(a[5]&&a[6]?'<a class="button" href="'+esc(a[6])+'">Download</a>':'')+(a[7]?'<a class="button secondary" href="'+esc(a[7])+'">'+(a[1]==="Clicker — AI Buddy"?"Windows app":"Play web")+'</a>':'')+'<a class="button secondary" href="'+esc(a[5])+'">Project</a></div></article>').join("");
+document.getElementById("apps").innerHTML=A.map(a=>'<article class="card"><div class="meta"><span class="tag">'+esc(a[3])+'</span><span class="price">FREE</span></div><h2>'+esc(a[0]+' '+a[1])+'</h2><p class="muted">'+esc(a[4])+'</p><div class="actions">'+(a[5]&&a[6]?'<a class="button" href="'+esc(a[6])+'">Download</a>':'')+(a[7]?'<a class="button secondary" href="'+esc(a[7])+'">'+(a[1]==="Clicker — AI Buddy"?"Windows app":"Play web")+'</a>':'')+(a[5]?'<a class="button secondary" href="'+esc(a[5])+'">Project</a>':'')+'</div></article>').join("");
 </script></body></html>
