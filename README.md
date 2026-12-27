@@ -1,20 +1,33 @@
 # Bear Den Store
 
-A simple, mobile-friendly catalogue for Lady Bear's published game releases and active projects. Every listed app and game is free; no paid tiers, subscriptions, or paid downloads.
+A free, mobile-first app and game marketplace for Lady Bear's projects and projects created with Jarvis. The experience is inspired by familiar app stores: browse categories, search projects, view release status, download APKs, open web games, and check for new releases.
 
-## Published downloads
+**Everything in the store is free.** No paid downloads, subscriptions, premium tiers, or in-store purchases.
 
-- **Puffle Rush v1.40** — [Download APK](https://github.com/solo23cute/Puffle-Rush-Game/releases/download/v1.40/PuffleRush-v1.40.apk)
-- **Candy Rush v1.4.45** — [Download APK](https://github.com/solo23cute/Candy-Rush-mobile-game-/releases/download/v1.4.45/CandyRush-v1.4.45.apk)
-- **Sprite Hollow v4.9.97** — [Download APK](https://github.com/solo23cute/SpriteHollow/releases/download/v4.9.97/SpriteHollow-release.apk)
-- **Candy Rush Web** — [Play online](https://solo23cute.github.io/Candy-Rush-web/)
+## Store features
 
-The store lists only release assets verified from the repositories' GitHub Releases. Current source versions are newer than the latest public releases for Puffle Rush (source 1.45; published v1.40) and Candy Rush (source 1.4.52; published v1.4.45). Jarvis v5.2 is withheld pending signing-key remediation because private signing material was found in its public repository. Development and playtest projects are shown separately without presenting them as stable downloads.
+- Discover games, apps, creative tools, current projects, and future projects.
+- Curated featured projects plus automatic discovery of the owner's public GitHub repositories.
+- Search and category filters for games, apps, creative tools, available releases, and upcoming projects.
+- Live latest-release checks against each project's GitHub Releases.
+- Direct APK download links when a published release includes an APK; links to web versions when available.
+- Project and release-history links for every listed repository.
+- Responsive mobile-first layout.
 
-## Preview locally
+## Updates and installation
 
-Open `index.html` in a browser. The page is static HTML/CSS and does not require a package install or build step.
+The store checks GitHub Releases for the latest published version and offers the newest APK download. On Android, the user confirms installation through Android's package installer. Android does not allow a website to silently replace installed apps or inspect arbitrary installed-app versions, so the store cannot silently install updates or reliably identify which version is already installed.
 
-## Deployment
+For an update to install over an existing app and preserve its data, the new APK must use the same application ID, be signed with the same signing certificate, and have a higher version code. If those conditions are not met, Android may reject the update or treat it as a different app. The store does not claim an APK is a production release unless it is published as a project release.
 
-Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The `.github/workflows/pages.yml` workflow then uploads and deploys the root static site on updates to `main`. On the first deployment, enable Pages once in repository settings; the connected automation token cannot create a new Pages site through the API, so the workflow will stop at its configuration step until that one-time setting is enabled.
+## Local preview
+
+Open `index.html` in a browser. The page uses plain HTML, CSS and JavaScript; no package installation or build step is required.
+
+## GitHub Pages deployment
+
+In repository settings, enable **Settings → Pages → Build and deployment → GitHub Actions**. The workflow in `.github/workflows/pages.yml` deploys the static site on updates to `main`. The first deployment may require Pages to be enabled once in repository settings.
+
+## Project catalogue
+
+The store contains curated entries for known games and apps and automatically discovers additional public repositories owned by `solo23cute`. Private repositories cannot be discovered by the public store visitor API; add a curated entry if a private project's name should be shown publicly, and do not expose private source or release assets unintentionally.
