@@ -9,7 +9,7 @@ A simple, mobile-friendly catalogue for Lady Bear's published game releases and 
 - **Sprite Hollow v4.9.97** — [Download APK](https://github.com/solo23cute/SpriteHollow/releases/download/v4.9.97/SpriteHollow-release.apk)
 - **Candy Rush Web** — [Play online](https://solo23cute.github.io/Candy-Rush-web/)
 
-The store lists only release assets verified from the repositories' GitHub Releases. Development and playtest projects are shown separately without presenting them as stable downloads.
+The store lists only release assets verified from the repositories' GitHub Releases. Current source versions are newer than the latest public releases for Puffle Rush (source 1.45; published v1.40) and Candy Rush (source 1.4.52; published v1.4.45). Jarvis v5.2 is withheld pending signing-key remediation because private signing material was found in its public repository. Development and playtest projects are shown separately without presenting them as stable downloads.
 
 ## Preview locally
 
