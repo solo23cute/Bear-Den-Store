@@ -13,7 +13,7 @@ Audited archive: `your_files.zip` (27,713,718 bytes). All six nested APKs below 
 
 ## Bear Den Store catalog comparison
 
-Both store APKs contain `assets/catalog.json`, with `store = The Bear Den Store`, `updated = 2026-12-26`, and `price = Every game FREE`. The larger `Bear-Den-Games-Store.apk` contains 28 entries; `Bear-Den-Games-Store-v1.3.0.apk` contains 26. The 28-entry catalog is preserved alongside this report as `muse-archive-catalog-2026-12-26.json`.
+Both store APKs contain `assets/catalog.json`, with `store = The Bear Den Store`, `updated = 2026-12-26`, and `price = Every game FREE`. The larger `Bear-Den-Games-Store.apk` contains 28 entries; `Bear-Den-Games-Store-v1.3.0.apk` contains 26. The extracted 28-entry catalog is preserved in the ChatGPT working artifacts as `/mnt/data/muse_catalog.json`; it has not yet been committed to this repository. The 28-entry catalog is retained unchanged as an audit artifact, not approved for live publication.
 
 The 28-entry catalog includes both RemakeCraft and a separate Lil Bear AI Studio entry, while the known later consolidation says Studio functionality belongs inside RemakeCraft. It also lists UV Texture App separately although that functionality was folded into PolyForge. These are catalog cleanup candidates, not permission to delete source repositories. The archive catalog is retained unchanged as evidence; a corrected live catalog should omit those standalone listings while preserving RemakeCraft and PolyForge as separate apps.
 
