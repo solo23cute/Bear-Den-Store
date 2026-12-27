@@ -88,7 +88,7 @@ async function discoverPublicProjects(){
       if(repo.fork||repo.name.toLowerCase()==="bear-den-store"||known.has(repo.name.toLowerCase()))continue;
       const n=(repo.name+" "+(repo.description||"")).toLowerCase();
       const kind=/game|rush|runner|hollow|sprite|bear|candy|puffle|omniverse/.test(n)?"game":/ai|assistant|story|mobile|app/.test(n)?"app":"tool";
-      projects.push({id:"repo-"+repo.id,repo:repo.name,name:repo.name.replace(/[-_]+/g," ").replace(/\\b\\w/g,m=>m.toUpperCase()),kind,icon:kind==="game"?"🎮":kind==="app"?"📱":"🧰",maker:"Lady Bear · Jarvis project",desc:repo.description||"A project from the Lady Bear and Jarvis repository collection.",upcoming:true,archived:repo.archived});
+      projects.push({id:"repo-"+repo.id,repo:repo.name,name:repo.name.replace(/[-_]+/g," ").replace(/\b\w/g,m=>m.toUpperCase()),kind,icon:kind==="game"?"🎮":kind==="app"?"📱":"🧰",maker:"Lady Bear · Jarvis project",desc:repo.description||"A project from the Lady Bear and Jarvis repository collection.",upcoming:true,archived:repo.archived});
       known.add(repo.name.toLowerCase());
     }
   }catch(error){$("status").textContent="Showing saved project directory; live repository discovery is temporarily unavailable."}
