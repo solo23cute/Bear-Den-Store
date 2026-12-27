@@ -1,6 +1,6 @@
 # Bear Den Store
 
-A simple, mobile-friendly catalogue for Lady Bear's published game releases and active projects.
+A simple, mobile-friendly catalogue for Lady Bear's published game releases and active projects. Every listed app and game is free; no paid tiers, subscriptions, or paid downloads.
 
 ## Published downloads
 
