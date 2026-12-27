@@ -17,4 +17,4 @@ Open `index.html` in a browser. The page is static HTML/CSS and does not require
 
 ## Deployment
 
-Enable GitHub Pages for this repository using the `main` branch and `/(root)` as the publishing source.
+Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The `.github/workflows/pages.yml` workflow then uploads and deploys the root static site on updates to `main`. On the first deployment, enable Pages once in repository settings; the connected automation token cannot create a new Pages site through the API, so the workflow will stop at its configuration step until that one-time setting is enabled.
