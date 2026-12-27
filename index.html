@@ -1,73 +1,38 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#20152f">
-  <meta name="description" content="Official Lady Bear game downloads and project links.">
-  <title>Bear Den Store</title>
-  <style>
-    :root{color-scheme:dark;--bg:#17121f;--panel:#251d31;--line:#443653;--text:#fff8ff;--muted:#c8bad3;--pink:#ff9acb;--mint:#9debd0}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#3a2146 0,transparent 34rem),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
-    main{width:min(1080px,92vw);margin:auto;padding:42px 0 64px}header{margin-bottom:30px}h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.05;margin:0 0 12px}h2{font-size:1.25rem;margin:0 0 8px}p{margin:0 0 14px}.sub{color:var(--muted);max-width:680px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}.card{background:linear-gradient(145deg,#2d223a,var(--panel));border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;min-height:210px}.tag{display:inline-flex;align-self:flex-start;border:1px solid #5a4568;border-radius:999px;padding:3px 10px;color:var(--mint);font-size:.78rem;font-weight:700;letter-spacing:.04em;margin-bottom:12px}.muted{color:var(--muted);font-size:.92rem}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:14px}a{color:var(--pink);text-underline-offset:3px}.button{display:inline-block;background:var(--pink);color:#26162a;text-decoration:none;font-weight:800;border-radius:999px;padding:9px 15px}.button.secondary{background:transparent;color:var(--text);border:1px solid #735c83}.note{border-left:3px solid var(--mint);padding:10px 14px;background:#211c2b;border-radius:0 10px 10px 0;margin:24px 0;color:var(--muted)}footer{margin-top:34px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.88rem}
-  </style>
-</head>
-<body>
-<main>
-  <header>
-    <h1>🐻 Bear Den Store</h1>
-    <p class="sub">Official downloads and project links for Lady Bear games. Only published release files are offered as downloads; projects without a verified public release are clearly marked as in development.</p>
-  </header>
-  <section aria-labelledby="games-title">
-    <h2 id="games-title">Available games</h2>
-    <div class="grid">
-      <article class="card">
-        <span class="tag">ANDROID · RELEASE</span>
-        <h2>🎮 Puffle Rush</h2>
-        <p class="muted">Latest published release: v1.40 · December 15, 2026. Current source version: 1.45; newer build is not yet a published signed release.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/solo23cute/Puffle-Rush-Game/releases/download/v1.40/PuffleRush-v1.40.apk">Download APK</a>
-          <a class="button secondary" href="https://github.com/solo23cute/Puffle-Rush-Game/releases">All releases</a>
-        </div>
-      </article>
-      <article class="card">
-        <span class="tag">ANDROID · RELEASE</span>
-        <h2>🍬 Candy Rush</h2>
-        <p class="muted">Latest published release: v1.4.45 · December 24, 2026. Current source version: 1.4.52; newer build is not yet a published release.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/solo23cute/Candy-Rush-mobile-game-/releases/download/v1.4.45/CandyRush-v1.4.45.apk">Download APK</a>
-          <a class="button secondary" href="https://github.com/solo23cute/Candy-Rush-mobile-game-/releases">All releases</a>
-          <a class="button secondary" href="https://solo23cute.github.io/Candy-Rush-web/">Play web version</a>
-        </div>
-      </article>
-      <article class="card">
-        <span class="tag">ANDROID · RELEASE</span>
-        <h2>🧸 Sprite Hollow</h2>
-        <p class="muted">Latest published release found: v4.9.97 · December 10, 2026.</p>
-        <div class="actions">
-          <a class="button" href="https://github.com/solo23cute/SpriteHollow/releases/download/v4.9.97/SpriteHollow-release.apk">Download APK</a>
-          <a class="button secondary" href="https://github.com/solo23cute/SpriteHollow/releases">All releases</a>
-        </div>
-      </article>
-    </div>
-  </section>
-  <section aria-labelledby="work-title" style="margin-top:30px">
-    <h2 id="work-title">In development</h2>
-    <div class="grid">
-      <article class="card"><span class="tag">DEVELOPMENT</span><h2>🐻 Super Bear Rush</h2><p class="muted">Godot project validation is underway. No public release APK was found.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/Super-Bear-Rush">Project repository</a></div></article>
-      <article class="card"><span class="tag">PLAYTEST BUILD</span><h2>🌎 Armyverse / Omniverse</h2><p class="muted">Windows playtest pipeline exists; no public release download was found.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/omniverse">Project repository</a></div></article>
-      <article class="card"><span class="tag">DEVELOPMENT</span><h2>🐻 Lil Bear / AI Lady Bear Studio</h2><p class="muted">Studio brain, Re-engineer skills and project-building workflow. No published release APK was found yet; the project remains in development.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/Lil-Bear-AI-Studio">Project repository</a></div></article>
-      <article class="card"><span class="tag">ANDROID · PRE-RELEASE APK</span><h2>🧩 RemakeCraft</h2><p class="muted">v0.3.0 Re-craft Edition preview. This is a published debug/prerelease APK, not a stable production release. Includes app analysis and original project recreation workflows.</p><div class="actions"><a class="button" href="https://github.com/solo23cute/RemakeCraft/releases/download/v0.3.0/app-debug.apk">Download preview APK</a><a class="button secondary" href="https://github.com/solo23cute/RemakeCraft/releases">All releases</a><a class="button secondary" href="https://github.com/solo23cute/RemakeCraft">Project repository</a></div></article>
-      <article class="card"><span class="tag">ANDROID · PRE-RELEASE APK</span><h2>🧊 PolyForge 3D</h2><p class="muted">v1.1.6 creator preview. This is a published prerelease APK, not a stable production release. Validate import, cutout, recolor, texture and export workflows before treating it as production-ready.</p><div class="actions"><a class="button" href="https://github.com/solo23cute/PolyForge-3D/releases/download/v1.1.6/PolyForge-3D-1.1.6-code9.apk">Download preview APK</a><a class="button secondary" href="https://github.com/solo23cute/PolyForge-3D/releases">All releases</a><a class="button secondary" href="https://github.com/solo23cute/PolyForge-3D">Project repository</a></div></article>
-      <article class="card"><span class="tag">ANDROID · WINDOWS · CHROME · RELEASE</span><h2>🤝 Clicker AI Buddy</h2><p class="muted">Published v3.5.11 release. The Clicker source project is retained while its useful assistant capabilities are integrated into Jarvis.</p><div class="actions"><a class="button" href="https://github.com/solo23cute/clicker/releases/download/v3.5.11/Clicker.apk">Download Android APK</a><a class="button" href="https://github.com/solo23cute/clicker/releases/download/v3.5.11/Clicker.exe">Download Windows app</a><a class="button secondary" href="https://github.com/solo23cute/clicker/releases/download/v3.5.11/ClickerChromeExtension.zip">Chrome extension</a><a class="button secondary" href="https://github.com/solo23cute/clicker">Project repository</a></div></article>
-      <article class="card"><span class="tag">PLANNED · NO DOWNLOAD</span><h2>📚 StoryVerse AI</h2><p class="muted">Planned offline-first audio-series and story app. The repository is currently empty and no release build is available; this remains a back-burner project.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/storyverse-ai-android">Project repository</a></div></article>
-      <article class="card"><span class="tag">DEVELOPMENT · NO RELEASE</span><h2>🧵 UV Texture Tool</h2><p class="muted">Standalone texture utility under review for reusable workflows in PolyForge 3D. No published release APK was found.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/UV-texture-app">Project repository</a></div></article>
-      <article class="card"><span class="tag">SECURITY REVIEW</span><h2>🤖 Jarvis AI</h2><p class="muted">A v5.2 release exists, but its signing material was publicly exposed. Downloads are withheld here until signing-key remediation and update compatibility are resolved.</p><div class="actions"><a class="button secondary" href="https://github.com/solo23cute/jarvis">Project repository</a></div></article>
-    </div>
-  </section>
-  <p class="note">Android APKs are downloaded from the projects’ official GitHub Releases. Check the release notes and your device’s Android compatibility before installing. This store does not claim that a newly built QA artifact is a published stable release.</p>
-  <footer>Bear Den Store · Lady Bear projects · Release information checked December 27, 2026.</footer>
-</main>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#20152f"><title>Bear Den Store — Everything Free</title><style>
+:root{color-scheme:dark;--bg:#17121f;--panel:#251d31;--line:#443653;--text:#fff8ff;--muted:#c8bad3;--pink:#ff9acb;--mint:#9debd0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#3a2146,transparent 34rem),var(--bg);color:var(--text);font:16px/1.55 system-ui}main{width:min(1120px,92vw);margin:auto;padding:38px 0 60px}h1{font-size:clamp(2.1rem,6vw,3.5rem);line-height:1.05;margin:0 0 12px}.sub,.muted,footer{color:var(--muted)}.free{display:inline-block;border:1px solid #4f9f87;background:#173a34;color:#b7ffe9;border-radius:999px;padding:6px 13px;font-weight:900;margin:8px 0 14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:14px}.card{background:linear-gradient(145deg,#2d223a,var(--panel));border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;min-height:205px}.meta{display:flex;justify-content:space-between;gap:8px;margin-bottom:10px}.tag{border:1px solid #5a4568;border-radius:999px;padding:3px 9px;color:var(--mint);font-size:.75rem;font-weight:800}.price{font-size:.75rem;font-weight:900;color:#b7ffe9}.muted{font-size:.9rem}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:auto;padding-top:14px}a{color:var(--pink)}.button{display:inline-block;background:var(--pink);color:#26162a;text-decoration:none;font-weight:800;border-radius:999px;padding:8px 13px;font-size:.9rem}.secondary{background:transparent;color:var(--text);border:1px solid #735c83}.note{border-left:3px solid var(--mint);padding:10px 14px;background:#211c2b;border-radius:0 10px 10px 0;margin:24px 0;color:var(--muted)}footer{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:.86rem}</style></head><body><main>
+<h1>🐻 Bear Den Store</h1><div class="free">EVERY APP IS FREE · NO PAID TIERS · NO SUBSCRIPTIONS</div><p class="sub">All Lady Bear games and apps in one place. Published downloads are linked directly; unfinished projects are marked clearly and are never presented as install-ready releases.</p><div class="grid" id="apps"></div>
+<p class="note"><b>Download safety:</b> Direct APK links are limited to public GitHub release assets. Jarvis downloads are withheld while signing-key remediation is completed. The Bear Den Store APK was recovered from the Muse handoff archive, but is not yet attached to this repository; the Android source/build project is also missing here. The recovered Puffle level artwork is documented in README.md.</p><footer>Bear Den Store · Every app and game is free.</footer></main><script>
+const A=[
+["🐾","Puffle Rush","Games","Released · v1.40","Single-player puffle runner.","https://github.com/solo23cute/Puffle-Rush-Game","https://github.com/solo23cute/Puffle-Rush-Game/releases/download/v1.40/PuffleRush-v1.40.apk"],
+["🍬","Candy Rush","Games","Released · v1.4.45","Single-player candy runner with themed worlds and progression.","https://github.com/solo23cute/Candy-Rush-mobile-game-","https://github.com/solo23cute/Candy-Rush-mobile-game-/releases/download/v1.4.45/CandyRush-v1.4.45.apk","https://solo23cute.github.io/Candy-Rush-web/"],
+["🥚","SpriteHollow","Games","Released · v4.9.97","Hatch, collect and care for puffles.","https://github.com/solo23cute/SpriteHollow","https://github.com/solo23cute/SpriteHollow/releases/download/v4.9.97/SpriteHollow-release.apk"],
+["🌐","SpriteHollow Web","Games","Web project","Browser companion project.","https://github.com/solo23cute/SpriteHollow-web"],
+["🌆","Armyverse: No Limits","Games","In development","Single-player open-world life and exploration project.","https://github.com/solo23cute/omniverse"],
+["🐻","Super Bear Rush","Games","In development · Godot","Explorable 3D bear adventure; recovered proof project, not full release.","https://github.com/solo23cute/Super-Bear-Rush"],
+["🐻","Super Bear Run","Games","Archived build","Earlier runner; recovered APK not yet published as a verified public release.","https://github.com/solo23cute/Super-Bear-Rush"],
+["🧊","PolyForge 3D","Tools","Preview · v1.1.6","3D model creator; preview APK, not stable production.","https://github.com/solo23cute/PolyForge-3D","https://github.com/solo23cute/PolyForge-3D/releases/download/v1.1.6/PolyForge-3D-1.1.6-code9.apk"],
+["🔨","RemakeCraft","Tools","Preview · v0.3.0","App analysis and original project recreation; includes Lil Bear Studio and Re-engineer tools.","https://github.com/solo23cute/RemakeCraft","https://github.com/solo23cute/RemakeCraft/releases/download/v0.3.0/app-debug.apk"],
+["🐻","Lil Bear AI Studio","Tools","In development","Lil Bear AI and project studio; Studio features also live inside RemakeCraft.","https://github.com/solo23cute/Lil-Bear-AI-Studio"],
+["🤖","Jarvis for Windows","Tools","Downloads paused · v5.2","Windows AI assistant. Download withheld pending signing-key rotation and release verification.","https://github.com/solo23cute/jarvis"],
+["📱","Jarvis Mobile","Tools","In development","Mobile Jarvis companion; no verified public APK yet.","https://github.com/solo23cute/jarvis"],
+["🖱️","Clicker — AI Buddy","Tools","Released · v3.5.11","AI buddy with Android and Windows builds.","https://github.com/solo23cute/clicker","https://github.com/solo23cute/clicker/releases/download/v3.5.11/Clicker.apk","https://github.com/solo23cute/clicker/releases/download/v3.5.11/Clicker.exe"],
+["🎨","UV Texture App","Tools","Coming soon","Standalone UV texture workflow for 3D models.","https://github.com/solo23cute/UV-texture-app"],
+["📖","StoryVerse AI","Tools","Coming soon","Offline-first audio-series and AI writing concept.","https://github.com/solo23cute/storyverse-ai-android"],
+["🛍️","The Bear Den Store","Tools","APK recovered · repo pending","Store APK recovered in Muse handoff archive; not yet attached to this repo. Android source/build project also needs recovery.","https://github.com/solo23cute/Bear-Den-Store"],
+["🥚","Sprite Hollow Virtual Pet (Classic)","Classic","Coming soon","Earlier classic virtual-pet project.","https://github.com/solo23cute/The-Sprite-Hollows-Virtual-Pet-Moblie-Game"],
+["🐾","Puffle Rush 2 (Early)","Classic","Coming soon","Earlier Puffle Rush sequel experiment.","https://github.com/solo23cute/Puffle-Rush2"],
+["🏃","Stunning Sniffle — Puffle Runner","Classic","Coming soon","Early endless-runner experiment.","https://github.com/solo23cute/stunning-sniffle"],
+["✨","Sprite Collect & Care Mobile","Classic","Coming soon","Collect, care for, merge and level up sprites.","https://github.com/solo23cute/sprite-collect-and-care-and-merge-and-level-up-mobile"],
+["🎢","Puffle Rush — Roller Pet Sanctuary","Classic","Coming soon","Earlier roller-pet sanctuary version.","https://github.com/solo23cute/puffle-rush"],
+["🌟","The Sprite Hollow v3.4.5","Classic","Coming soon","Earlier Sprite Hollow version.","https://github.com/solo23cute/The-Sprite-Hollow-V.3.4.5.V55"],
+["💫","Sprite Hollow (Classic)","Classic","Coming soon","Earlier private Sprite Hollow version.","https://github.com/solo23cute/sprite-hollow"],
+["🐣","Puuffe (Early)","Classic","Coming soon","Early puffle-game experiment.","https://github.com/solo23cute/puuffe"],
+["🍭","Candy RUSH (Classic)","Classic","Coming soon","Earlier Candy Rush project.","https://github.com/solo23cute/Candy-RUSH"],
+["🛤️","Puffle Rush Endless Runner Features","Classic","In development","Separate early feature repository for runner mechanics.","https://github.com/solo23cute/puffle-rush-endless-runner-features"],
+["🧸","Sprite Collect & Care Game","Classic","Coming soon","Earlier Sprite Collect & Care game.","https://github.com/solo23cute/sprite-collect-and-care-and-merge-and-level-up-mobile-game"],
+["🌈","The Sprite Hollow Mobile v30","Classic","Coming soon","Earlier Sprite Hollow mobile project.","https://github.com/solo23cute/The-Sprite-Hollow-Mobile-Game-V.30.00"],
+["🪺","Mid Sprite Hollow","Classic","Coming soon","Earlier Sprite Hollow project.","https://github.com/solo23cute/Mid-Sprite-Hollow"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("apps").innerHTML=A.map(a=>'<article class="card"><div class="meta"><span class="tag">'+esc(a[3])+'</span><span class="price">FREE</span></div><h2>'+esc(a[0]+' '+a[1])+'</h2><p class="muted">'+esc(a[4])+'</p><div class="actions">'+(a[5]&&a[6]?'<a class="button" href="'+esc(a[6])+'">Download</a>':'')+(a[7]?'<a class="button secondary" href="'+esc(a[7])+'">'+(a[1]==="Clicker — AI Buddy"?"Windows app":"Play web")+'</a>':'')+'<a class="button secondary" href="'+esc(a[5])+'">Project</a></div></article>').join("");
+</script></body></html>
