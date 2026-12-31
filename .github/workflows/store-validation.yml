@@ -1,0 +1,51 @@
+name: Bear Den Store validation
+
+on:
+  pull_request:
+    paths:
+      - "index.html"
+      - ".github/workflows/store-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - ".github/workflows/store-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Extract and syntax-check the inline store JavaScript
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, flags=re.S | re.I)
+          if not scripts:
+              raise SystemExit("No inline JavaScript found")
+          Path("/tmp/store.js").write_text(scripts[-1], encoding="utf-8")
+          PY
+          node --check /tmp/store.js
+      - name: Validate catalog IDs and repository targets
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          assert 'repo:"Puffle-Rush-Game",name:"Puffle Rush Game"' in html
+          assert 'id:"super-bear-kart",repo:"",name:"Super Bear Kart Adventure"' in html
+          assert 'id:"jarvis",repo:"jarvis"' in html and 'hold:true' in html
+          assert 'id:"lil-bear"' not in html
+          assert 'id:"uv-texture"' not in html
+          assert 'id:"puffle-rush-2"' not in html
+          assert 'if(!repo)return null' in html
+          print("Store catalog assertions passed.")
+          PY
