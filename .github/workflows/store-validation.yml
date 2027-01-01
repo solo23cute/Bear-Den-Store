@@ -41,11 +41,15 @@ jobs:
           from pathlib import Path
           html = Path("index.html").read_text(encoding="utf-8")
           assert 'repo:"Puffle-Rush-Game",name:"Puffle Rush Game"' in html
-          assert 'id:"super-bear-kart",repo:"",name:"Super Bear Kart Adventure"' in html
+          assert 'id:"super-bear-kart",repo:"Super-Bear-Kart-Adventure",name:"Super Bear Kart Adventure"' in html
           assert 'id:"jarvis",repo:"jarvis"' in html and 'hold:true' in html
           assert 'id:"lil-bear"' not in html
           assert 'id:"uv-texture"' not in html
           assert 'id:"puffle-rush-2"' not in html
           assert 'if(!repo)return null' in html
+          assert 'function discoverPublicProjects' not in html
+          assert 'Project page</a>' not in html
+          assert 'Releases</a>' not in html
+          assert 'Get latest APK' in html
           print("Store catalog assertions passed.")
           PY
