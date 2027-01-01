@@ -7,11 +7,11 @@ A free, mobile-first app and game marketplace for Lady Bear's projects and proje
 ## Store features
 
 - Discover games, apps, creative tools, current projects, and future projects.
-- Curated featured projects plus automatic discovery of the owner's public GitHub repositories.
+- A curated consumer-facing catalogue of apps and games; source repositories remain internal release lookup metadata.
 - Search and category filters for games, apps, creative tools, available releases, and upcoming projects.
 - Live latest-release checks against each project's GitHub Releases.
 - Direct APK download links when a published release includes an APK; links to web versions when available.
-- Project and release-history links for every listed repository.
+- APK download links only for published releases that actually contain an APK, plus links to playable web editions.
 - Responsive mobile-first layout.
 
 ## Updates and installation
@@ -30,4 +30,4 @@ In repository settings, enable **Settings → Pages → Build and deployment →
 
 ## Project catalogue
 
-The store contains curated entries for known games and apps and automatically discovers additional public repositories owned by `solo23cute`. Private repositories cannot be discovered by the public store visitor API; add a curated entry if a private project's name should be shown publicly, and do not expose private source or release assets unintentionally.
+The store displays curated consumer-facing apps and games only. It does not list or link source repositories as store products. Repository identifiers in the catalogue are used privately by the page to query public release metadata. Add a curated app/game entry when a project is ready to be represented to visitors; do not expose private source or release assets unintentionally.
