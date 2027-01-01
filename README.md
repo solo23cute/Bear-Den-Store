@@ -11,7 +11,7 @@ A free, mobile-first app and game marketplace for Lady Bear's projects and proje
 - Search and category filters for games, apps, creative tools, available releases, and upcoming projects.
 - Live latest-release checks against each project's GitHub Releases.
 - Direct APK download links when a published release includes an APK; links to web versions when available.
-- APK download links only for published releases that actually contain an APK, plus links to playable web editions.
+- APK download links only for published mobile releases that actually contain an APK. Apps without a verified APK are marked as coming soon or held.
 - Responsive mobile-first layout.
 
 ## Updates and installation
@@ -30,4 +30,4 @@ In repository settings, enable **Settings → Pages → Build and deployment →
 
 ## Project catalogue
 
-The store displays curated consumer-facing apps and games only. It does not list or link source repositories as store products. Repository identifiers in the catalogue are used privately by the page to query public release metadata. Add a curated app/game entry when a project is ready to be represented to visitors; do not expose private source or release assets unintentionally.
+The store displays curated Android mobile apps and games only. Websites, browser games, desktop-only tools, and source-only repositories are excluded. It does not list or link source repositories as store products. Repository identifiers in the catalogue are used privately by the page to query public release metadata. Add a curated app/game entry when a project is ready to be represented to visitors; do not expose private source or release assets unintentionally.
