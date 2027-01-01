@@ -51,5 +51,14 @@ jobs:
           assert 'Project page</a>' not in html
           assert 'Releases</a>' not in html
           assert 'Get latest APK' in html
+          assert 'Play online' not in html
+          assert 'p.web?' not in html
+          assert 'data-filter="tool"' not in html
+          assert 'kind:"tool"' not in html
+          assert 'Candy Rush Web' not in html
+          assert 'Puffle Rush Game · Web development build' not in html
+          assert 'Sprite Hollow Web' not in html
+          assert 'Super Bear Rush Web' not in html
+          assert 'Android mobile games and apps only' in html
           print("Store catalog assertions passed.")
           PY
